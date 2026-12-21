@@ -17,14 +17,15 @@ Python · FastAPI · PostgreSQL
 ### <img src="./interest-reliability.svg" width="23" height="23" align="top" alt=""> &nbsp; A few things I've worked on
 
 - [**Interpretable ML for Urban Housing Affordability**](https://github.com/mervepakcan/Thesis-Project) — My master's thesis, exploring housing price drivers through interpretable models and visual analytics.
-- [**Diffusion Models as Plug-and-Play Priors**](https://github.com/mervepakcan/Reproduction_Project_Diffusion_Models) — Reproducing part of a research paper on MNIST to explore controllable generation without retraining.
 - [**NLP experiments**](https://github.com/mervepakcan/Natural_Language_Processing_Projects) — Autocorrection and sentiment classification.
 - [**Electricity price forecasting**](https://github.com/mervepakcan/Household-Electricity-Prices-in-Europe) — Comparing statistical and hybrid forecasting models.
 - [**Career Path App**](https://github.com/mervepakcan/Career-Path-App--Software-Development-Project-) — A course project on personalized career guidance.
 
-### <img src="./interest-decisions.svg" width="23" height="23" align="top" alt=""> &nbsp; Just for fun
+### <img src="./interest-decisions.svg" width="23" height="23" align="top" alt=""> &nbsp; Currently learning
 
-I also built a little [Asteroids game](https://github.com/mervepakcan/asteroids) in Python while learning.
+I'm working through [Boot.dev](https://www.boot.dev/) to strengthen my programming fundamentals and deepen my understanding of backend development.
+
+Exploring programming fundamentals through hands-on projects, including an Asteroids game built with Python and Pygame.
 
 <details>
 <summary>Recently updated public projects</summary>
