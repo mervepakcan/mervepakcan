@@ -1,24 +1,40 @@
-<img src="./banner.png" alt="Banner" style="width: 100%; height: 300px; object-fit: cover;">
+<img src="./banner.png" alt="AI Engineer &amp; Researcher" width="100%">
 
-### Hi, I'm Merve!
+### Hey, I'm Merve! 👋
 
-- AI Engineer with an MSc in Advanced Data Analytics.
-- Currently working with language models, retrieval systems, and data-driven applications.
-- Curious about how systems work, where they fail, and how we can make them better.
-- I enjoy coding, solving problems, and exploring new ideas.
+I'm an AI engineer with an MSc in Advanced Data Analytics. I like working with data, building useful things, and figuring out why they work (or why they don't).
 
-### Interests
+I'm curious about how systems make decisions with incomplete information, how we can understand and trust their outputs, and where human judgment fits in.
 
-- Learning and decision-making under uncertainty
-- Interpretability and reliability
-- Human–AI collaboration
-- Intelligent decision support systems
+### <img src="./interest-collaboration.svg" width="23" height="23" align="top" alt=""> &nbsp; What I'm building
 
-### Let's Connect
+**Funding intelligence platform** · *Private work project*
 
-[LinkedIn](https://www.linkedin.com/in/merve-pakcan/) · [Email](mailto:mervepakcan33@gmail.com)
+A system that helps people find and assess funding opportunities, bringing public-source monitoring, document analysis and search together with human-reviewed updates.
 
-<!---
-mervepakcan/mervepakcan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Python · FastAPI · PostgreSQL
+
+### <img src="./interest-reliability.svg" width="23" height="23" align="top" alt=""> &nbsp; A few things I've worked on
+
+- [**Interpretable ML for Urban Housing Affordability**](https://github.com/mervepakcan/Thesis-Project) — My master's thesis, exploring housing price drivers through interpretable models and visual analytics.
+- [**Diffusion Models as Plug-and-Play Priors**](https://github.com/mervepakcan/Reproduction_Project_Diffusion_Models) — Reproducing part of a research paper on MNIST to explore controllable generation without retraining.
+- [**NLP experiments**](https://github.com/mervepakcan/Natural_Language_Processing_Projects) — Autocorrection and sentiment classification.
+- [**Electricity price forecasting**](https://github.com/mervepakcan/Household-Electricity-Prices-in-Europe) — Comparing statistical and hybrid forecasting models.
+- [**Career Path App**](https://github.com/mervepakcan/Career-Path-App--Software-Development-Project-) — A course project on personalized career guidance.
+
+### <img src="./interest-decisions.svg" width="23" height="23" align="top" alt=""> &nbsp; Just for fun
+
+I also built a little [Asteroids game](https://github.com/mervepakcan/asteroids) in Python while learning.
+
+<details>
+<summary>Recently updated public projects</summary>
+
+<!-- recent-projects:start -->
+- [Asteroids (Python learning project)](https://github.com/mervepakcan/asteroids) — 2026-12-13
+- [Master's thesis](https://github.com/mervepakcan/Thesis-Project) — 2026-11-19
+- [Natural language processing](https://github.com/mervepakcan/Natural_Language_Processing_Projects) — 2026-02-04
+<!-- recent-projects:end -->
+
+</details>
+
+[All repositories](https://github.com/mervepakcan?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/merve-pakcan/) · [Email](mailto:mervepakcan33@gmail.com)
