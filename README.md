@@ -23,9 +23,9 @@ Python · FastAPI · PostgreSQL
 
 ### <img src="./interest-decisions.svg" width="23" height="23" align="top" alt=""> &nbsp; Currently learning
 
-I'm working through [Boot.dev](https://www.boot.dev/) to strengthen my programming fundamentals and deepen my understanding of backend development.
+I'm working through [Boot.dev](https://www.boot.dev/u/flawedbid04) to strengthen my programming fundamentals and deepen my understanding of backend development.
 
-Exploring programming fundamentals through hands-on projects, including an Asteroids game built with Python and Pygame.
+Exploring these concepts through hands-on projects, including an [Asteroids game](https://github.com/mervepakcan/asteroids) built with Python and Pygame.
 
 <details>
 <summary>Recently updated public projects</summary>
