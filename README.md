@@ -4,7 +4,6 @@
 - 🧠🤝 Focusing on Decision Support Systems & Human-AI Collaboration.
 - 👀 Passionate about **Machine learning, Python, and problem-solving**
 - 🚀 Currently expanding my skills in **Data Structures, Algorithms**
-- 🔍 Actively seeking opportunities as a **Researcher, AI / ML Engineer**
 - 📫 Reach out to me: mervepakcan33@gmail.com
 - 🔥 Data & Coding Enthusiast
 
